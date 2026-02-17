@@ -1,0 +1,249 @@
+@import url('https://fonts.googleapis.com/css2?family=Lobster&family=Patrick+Hand&family=Permanent+Marker&family=Roboto:ital,wght@0,100..900;1,100..900&family=Sour+Gummy:ital,wght@0,100..900;1,100..900&family=Trade+Winds&display=swap');
+
+#nav-list{
+    background-color:#d8d4d0;
+        display: flex;
+        position:sticky;
+        top:0;
+        z-index: 1000;
+      }
+      /*Logo*/
+.logo{
+        width: 70px;
+        height:70px;
+      }
+/*Shop Name*/
+.Sname{
+    padding-left: 10px;
+    font-family:"Lobstar",sans-serif;
+    font-size: 30px;
+    font-weight:bolder;
+    padding-top: 12px;
+    color:#8d6548;
+}
+/*Nav Bar*/
+.nav li{
+padding-left:170px;
+padding-top: 11px;
+font-family: "Lobstar",sans-serif;
+}
+.nav li a{
+  color:#8d6548;
+  font-size:21px;
+font-weight:700;
+cursor: pointer;
+}
+.nav-item a:hover{
+ color:#ffffff; 
+  background-color: #8d6548;;
+  border: 2px solid #301603;
+ /* border-radius:5px  5px ;*/
+  border-radius:50% 50% 10px 10px; /* Right side curve like a page */
+  transform: scale(1.1);
+  box-shadow: 2px 4px 10px rgba(0, 0, 0, 0.2);
+}
+/*Home(carousel)*/
+.carousel-item img{
+  height:500px;
+  width:10px;
+}
+#Home h2{
+  font-family: "Lobstar",sans-serif;
+  color:#301603;
+    font-size:35px;
+font-weight:700;
+}
+.carousel-item img {
+  height: 500px;   /* You can adjust this (like 350px or 450px) */
+   width: 80%;    
+   /* Keeps image proportion and fills space */
+}
+
+
+.carousel-caption h5,p{
+   color:rgb(165, 86, 11); 
+  
+}
+
+/*Nest(Home)*/
+#Nest{
+  display: flex;
+}
+
+/*Banner*/
+.banner{
+   position: relative;
+  width: 100%;
+  height: 350px; /* adjust banner height */
+  overflow: hidden;
+}
+
+.banner img{
+width: 100%;
+  height: 100%;
+  object-fit: cover; /* keeps image nicely cropped */
+  filter: brightness(70%); /* darkens image slightly for better text contrast */
+  border-radius:0px 0px 10px 10px;
+} 
+
+.quote{
+  position: absolute;
+  top: 20%;
+  left: 37%;
+  color:beige;
+  text-align: center;
+  /*background-color:#4B3A2A;*/
+  font-family: "Lobstar",sans-serif;;
+  font-size: 20px;
+  font-weight:700;
+
+}
+.quote p{
+   font-size: 2.5em;
+  margin: 0;
+}
+
+/*Library*/
+#Library h2{
+  font-size:35px;
+font-weight:700;
+  font-family: "Lobstar",sans-serif;
+  color:#301603;
+}
+
+/*Lib*/
+#Lib{
+  display: flex;
+  justify-content: space-around;
+  padding-left: 20px;
+  padding-right: 20px;
+  padding-top: 50px;
+}
+#Lib img{
+  height: 250px;
+}
+.card-body{
+  background-color: #b9b0a8;
+}
+.card-body h5{
+  color:#421e05;
+  font-family:"Lobstar",sans-serif;
+font-size: 20px;
+font-weight:700;
+}
+.card-body p{
+  color:#86400d;
+}
+.card-body a{
+  background-color: #421e05;
+   color :#f0eae5;
+  border:2px solid #af510f;
+}
+.card-body a:hover{
+  background-color: #8b400b;
+  color:beige;
+  border: 2px solid #af510f;
+}
+.card-body a:active      {
+  background-color: #5D4037; /* when clicked */
+  transform: scale(0.97); /* small press effect */
+}
+
+
+/*Lib1*/
+#Lib1{
+  display: flex;
+  justify-content: space-around;
+   padding-left: 20px;
+  padding-right: 20px;
+  padding-top: 50px;
+}
+#Lib1 img{
+  height: 250px;
+}
+
+/*Lib2*/
+#Lib2{
+  display:flex;
+  justify-content: space-around;
+  padding-left: 20px;
+  padding-right: 20px;
+  padding-top: 50px;
+}
+#Lib2 img{
+  height: 250px;
+}
+
+/*Lib3*/
+#Lib3{
+  display:flex;
+  justify-content: space-around;
+  padding-left: 20px;
+  padding-right: 20px;
+  padding-top: 50px;
+}
+#Lib3 img{
+  height: 250px;
+}
+
+/*Story*/
+.story-img img{
+height: 500px;
+padding:30px;
+border-radius: 10px;
+}
+.story-title{
+  padding: 30px;
+  color:#f0eae5;
+}
+.story-text{
+  padding: 30px;
+  color:white;
+}
+/*Contact*/
+footer{
+  margin-top: 30px;
+  background-color: black;
+}
+#foot{
+  /*background-color: black;*/
+  display: flex;
+  justify-content: space-around;
+   padding-left:20px;
+  padding-right:15px;
+  padding-top:50px;
+}
+#foot h4{
+  font-family: "Lobstar",sans-serif;
+color:#cfcac6;
+}
+#foot p{
+   color:#86400d;
+   font-family: "Lobstar",sans-serif;
+}
+
+
+.copy{
+  justify-content: center;
+  text-align: center;
+}
+#foot-nav ul{
+  display: flex;
+  flex-direction: column;
+}
+
+#foot-nav ul li a{
+  color:#86400d;
+  font-family: "Lobstar",sans-serif;
+  line-height: normal;
+}
+
+#foot-nav ul li a:hover{
+  color:#cfcac6;
+  background-color: none;
+}
+
+
+/*media query"*/
+/*mobile view*/
+
